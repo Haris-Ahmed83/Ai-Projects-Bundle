@@ -1,5 +1,5 @@
 {
-  "global_number": 477,
+  "global_number": 479,
   "completed": [
     1,
     2,
@@ -476,7 +476,9 @@
     473,
     474,
     475,
-    476
+    476,
+    477,
+    478
   ],
   "history": [
     {
@@ -4286,8 +4288,24 @@
       "month": 8,
       "engine": "fallback",
       "fallback": true
+    },
+    {
+      "number": 477,
+      "name": "Drawing Canvas App",
+      "concepts": "Canvas API, Mouse Events",
+      "month": 8,
+      "engine": "fallback",
+      "fallback": true
+    },
+    {
+      "number": 478,
+      "name": "Password Generator",
+      "concepts": "Random Generation, Clipboard API",
+      "month": 8,
+      "engine": "fallback",
+      "fallback": true
     }
   ],
-  "last_run": "2026-12-06T14:50:53Z",
-  "fallback_count": 313
+  "last_run": "2026-12-07T16:38:07Z",
+  "fallback_count": 315
 }
