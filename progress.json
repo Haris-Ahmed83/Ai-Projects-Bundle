@@ -1,5 +1,5 @@
 {
-  "global_number": 479,
+  "global_number": 481,
   "completed": [
     1,
     2,
@@ -478,7 +478,9 @@
     475,
     476,
     477,
-    478
+    478,
+    479,
+    480
   ],
   "history": [
     {
@@ -4304,8 +4306,24 @@
       "month": 8,
       "engine": "fallback",
       "fallback": true
+    },
+    {
+      "number": 479,
+      "name": "Unit Converter Pro",
+      "concepts": "Math Operations, Select Inputs",
+      "month": 8,
+      "engine": "fallback",
+      "fallback": true
+    },
+    {
+      "number": 480,
+      "name": "Stopwatch Application",
+      "concepts": "setInterval, Date Object",
+      "month": 8,
+      "engine": "fallback",
+      "fallback": true
     }
   ],
-  "last_run": "2026-12-07T16:38:07Z",
-  "fallback_count": 315
+  "last_run": "2026-12-07T17:49:12Z",
+  "fallback_count": 317
 }
