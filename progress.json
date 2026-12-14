@@ -1,5 +1,5 @@
 {
-  "global_number": 505,
+  "global_number": 507,
   "completed": [
     1,
     2,
@@ -504,7 +504,9 @@
     501,
     502,
     503,
-    504
+    504,
+    505,
+    506
   ],
   "history": [
     {
@@ -4538,8 +4540,24 @@
       "month": 9,
       "engine": "fallback",
       "fallback": true
+    },
+    {
+      "number": 505,
+      "name": "Markdown Previewer",
+      "concepts": "Text Parsing, Real-time Preview",
+      "month": 9,
+      "engine": "fallback",
+      "fallback": true
+    },
+    {
+      "number": 506,
+      "name": "Expense Tracker Pro",
+      "concepts": "CRUD Operations, localStorage",
+      "month": 9,
+      "engine": "fallback",
+      "fallback": true
     }
   ],
-  "last_run": "2026-12-13T20:34:07Z",
-  "fallback_count": 341
+  "last_run": "2026-12-14T21:57:02Z",
+  "fallback_count": 343
 }
