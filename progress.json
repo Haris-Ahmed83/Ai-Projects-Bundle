@@ -1,5 +1,5 @@
 {
-  "global_number": 549,
+  "global_number": 551,
   "completed": [
     1,
     2,
@@ -548,7 +548,9 @@
     545,
     546,
     547,
-    548
+    548,
+    549,
+    550
   ],
   "history": [
     {
@@ -4934,8 +4936,24 @@
       "month": 10,
       "engine": "fallback",
       "fallback": true
+    },
+    {
+      "number": 549,
+      "name": "Todo List with Categories",
+      "concepts": "CRUD Operations, Filtering",
+      "month": 10,
+      "engine": "fallback",
+      "fallback": true
+    },
+    {
+      "number": 550,
+      "name": "QR Code Generator",
+      "concepts": "Canvas API, Download API",
+      "month": 10,
+      "engine": "fallback",
+      "fallback": true
     }
   ],
-  "last_run": "2026-12-24T12:55:35Z",
-  "fallback_count": 385
+  "last_run": "2026-12-25T11:55:20Z",
+  "fallback_count": 387
 }
