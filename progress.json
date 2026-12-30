@@ -1,5 +1,5 @@
 {
-  "global_number": 571,
+  "global_number": 573,
   "completed": [
     1,
     2,
@@ -570,7 +570,9 @@
     567,
     568,
     569,
-    570
+    570,
+    571,
+    572
   ],
   "history": [
     {
@@ -5132,8 +5134,24 @@
       "month": 10,
       "engine": "fallback",
       "fallback": true
+    },
+    {
+      "number": 571,
+      "name": "Recipe Finder App",
+      "concepts": "Fetch API, Search/Filter",
+      "month": 10,
+      "engine": "fallback",
+      "fallback": true
+    },
+    {
+      "number": 572,
+      "name": "Habit Tracker Calendar",
+      "concepts": "Calendar View, localStorage",
+      "month": 10,
+      "engine": "fallback",
+      "fallback": true
     }
   ],
-  "last_run": "2026-12-30T12:31:46Z",
-  "fallback_count": 407
+  "last_run": "2026-12-30T13:20:38Z",
+  "fallback_count": 409
 }
